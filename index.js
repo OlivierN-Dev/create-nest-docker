@@ -21,8 +21,7 @@ import { parseArgs } from 'node:util';
 import * as prompts from '@clack/prompts';
 import { downloadTemplate } from 'giget';
 
-// Replace <your-account> with the GitHub account or organization hosting the template.
-const TEMPLATE_REPOSITORY = 'gh:<your-account>/nest-docker';
+const TEMPLATE_REPOSITORY = 'gh:OlivierN-Dev/nest-docker';
 
 /** Files that describe the template itself, not the new project. */
 const TEMPLATE_ONLY_FILES = ['CHANGELOG.md'];
