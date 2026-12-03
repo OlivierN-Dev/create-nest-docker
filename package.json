@@ -1,0 +1,21 @@
+{
+  "name": "create-nest-docker",
+  "version": "1.0.0",
+  "description": "Create a NestJS API with Docker, automatic HTTPS, CI and releases, ready for production",
+  "keywords": ["nestjs", "docker", "template", "starter", "create", "caddy", "mercure"],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "create-nest-docker": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.11.0",
+    "giget": "^2.0.0"
+  }
+}
